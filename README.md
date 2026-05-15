@@ -1,1 +1,7 @@
-# KisanSarthi
+streamlit
+langchain
+langchain-google-genai
+langchain-community
+PyPDF2
+faiss-cpu
+python-dotenv
